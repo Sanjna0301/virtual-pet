@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Pet Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🐾 Virtual Pet Simulator</h1>
+    <p class="subtitle">Take care of your friend</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="pet-setup">
+        <label for="petName">Give your pet a name:</label>
+        <div class="input-row">
+          <input id="petName" placeholder="e.g. kitty" />
+          <button id="setNameBtn">Start</button>
+        </div>
+      </div>
+
+      <div id="controls" class="controls hidden">
+        <div class="pet-info">
+          <img id="petImage" src="happy.gif" alt="Pet" />
+          <h3 id="petTitle"></h3>
+        </div>
+
+        <div class="actions">
+          <button data-action="feed" class="btn feed">🍓 Feed</button>
+          <button data-action="play" class="btn play">🎮 Play</button>
+          <button data-action="sleep" class="btn sleep">😴 Sleep</button>
+          <button data-action="status" class="btn status">📊 Status</button>
+          <button data-action="exit" class="btn exit">🚪 Exit</button>
+        </div>
+
+        <div id="log" class="log">Welcome! Name your pet to begin.</div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer>
+    <p>Created by <a href="https://github.com/Sanjna0301">👉 SANJANA 👈</a></p>
+  </footer>
+
+  <script src="script.js"></script>
